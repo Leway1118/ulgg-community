@@ -1,6 +1,6 @@
 # UL.GG Open Community
 
-[English](README.en.md) · [UL.GG](https://ulgg.online/)
+[English](README.en.md) · [UL.GG](https://ulgg.online/) · [網站社群中心](https://ulgg.online/pages/about.php?view=community)
 
 UL.GG 是由玩家維護的 Unlight 資訊與戰績服務。此公開儲存庫是問題回報、功能提案、開發進度與公共文件的社群入口，而非網站核心程式碼的公開專案。
 

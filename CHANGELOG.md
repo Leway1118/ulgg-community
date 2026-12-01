@@ -4,7 +4,7 @@
 
 ## 2026-12-02
 - **2026 年度回顧正式開放**：Steam 登入後可查看年度戰績、角色與隊伍統計、命運收藏及個人紀念卡。符合資格者完成年度人氣大賞五項問卷，可獲得 7 FS 及永久紀念徽章（每帳號一次）。[年度回顧](https://ulgg.online/pages/checkpoint/2026.php)
-- **Open Community V1**：獨立公開社群庫、問題回報、功能提案及開發進度文件上線。[社群庫](https://github.com/Leway1118/ulgg-community)
+- **Open Community V1**：獨立公開社群庫與三語網站社群中心正式上線，提供問題回報、功能提案、開發進度及電子郵件替代管道。[社群中心](https://ulgg.online/pages/about.php?view=community) · [社群庫](https://github.com/Leway1118/ulgg-community)
 
 ## 2026-12-01
 - **勝負判定統一**：戰績分析明確區分勝、負、平手、未判定。一般競技分析的勝率以有效勝敗為分母；無有效勝敗時不顯示百分比。
@@ -25,4 +25,4 @@
 
 ## English / 日本語
 Recent releases include the annual recap, clearer battle outcomes, character and deck analytics, Raising updates, and public community participation.
-最近の公開内容は、年間振り返り、対戦結果の区分改善、キャラクター・デッキ分析、育成機能、公開コミュニティです。詳細は上記の公式サイト内のお知らせをご覧ください。
+最近の公開内容は、年間振り返り、対戦結果の区分改善、キャラクター・デッキ分析、育成機能、公開コミュニティです。詳細は上記のUL.GG サイト内のお知らせをご覧ください。

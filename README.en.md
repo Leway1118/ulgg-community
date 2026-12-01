@@ -10,3 +10,5 @@ This repository is the public community hub for UL.GG, a player-maintained Unlig
 - [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
 
 Open community, transparent rules, private implementation, accountable governance. Proposals are reviewed before acceptance; no release date is promised. Do not submit personal data, credentials or private logs. UL.GG is an unofficial community service. Third-party rights remain with their respective owners. See [LICENSE](LICENSE).
+
+No GitHub account? [Email UL.GG](mailto:ulgg.online@gmail.com?subject=UL.GG%20Feedback). Do not post sensitive information publicly.

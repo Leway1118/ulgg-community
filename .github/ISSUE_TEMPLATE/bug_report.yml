@@ -1,0 +1,69 @@
+{
+  "name": "Bug Report / 問題回報",
+  "description": "回報可重現的網站或功能問題",
+  "labels": [
+    "bug"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "請勿公開帳號個資、憑證或安全漏洞。安全問題請使用 SECURITY.md 的私下回報入口。"
+      }
+    },
+    {
+      "type": "input",
+      "id": "page",
+      "attributes": {
+        "label": "頁面或功能 / Page",
+        "description": "提供不含私人參數的網址或功能名稱"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "steps",
+      "attributes": {
+        "label": "重現步驟 / Steps",
+        "description": "逐步描述如何重現問題"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "預期結果 / Expected"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "actual",
+      "attributes": {
+        "label": "實際結果 / Actual",
+        "description": "截圖請先遮蔽敏感資訊"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "environment",
+      "attributes": {
+        "label": "使用環境 / Environment",
+        "description": "瀏覽器、裝置及發生時間"
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

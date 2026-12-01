@@ -1,0 +1,10 @@
+{
+  "blank_issues_enabled": false,
+  "contact_links": [
+    {
+      "name": "Security / 安全回報",
+      "url": "https://github.com/Leway1118/ulgg-community/security",
+      "about": "安全漏洞與個資問題請私下回報"
+    }
+  ]
+}

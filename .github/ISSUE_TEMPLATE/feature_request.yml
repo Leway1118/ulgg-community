@@ -1,0 +1,53 @@
+{
+  "name": "Feature Request / 功能提案",
+  "description": "提出改善或新增功能的建議",
+  "labels": [
+    "enhancement"
+  ],
+  "body": [
+    {
+      "type": "textarea",
+      "id": "problem",
+      "attributes": {
+        "label": "問題與使用情境 / Problem",
+        "description": "說明目前的困難"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "proposal",
+      "attributes": {
+        "label": "提案 / Proposal",
+        "description": "說明希望達成的成果"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "alternative",
+      "attributes": {
+        "label": "替代方式 / Alternatives",
+        "description": "若有其他可行方式可補充"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "impact",
+      "attributes": {
+        "label": "影響與限制 / Impact",
+        "description": "可說明受影響使用者及可能風險"
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

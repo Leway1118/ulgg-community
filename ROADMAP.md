@@ -9,7 +9,7 @@
 | 角色分析與牌組強度排行 | 角色搜尋、Tier、COST/BP 篩選及對戰分析 |
 | 戰績結果與 BP/QP | 四種結果狀態與有效勝敗口徑、賽季判定修正 |
 | 無光遠征 | 命運支援收藏及自動育成操作 |
-| Open Community V1 P1–P3 | 公開問題回報、功能提案、產品更新摘要、公開規劃及[三語社群中心](https://ulgg.online/pages/about.php?view=community) |
+| Open Community V1 P1–P4 | 公開問題回報、功能提案、產品更新摘要、公開規劃、[三語社群中心](https://ulgg.online/pages/about.php?view=community)及[規則與統計方法](docs/RULES_AND_ANALYTICS.md) |
 
 ## 開發中 / In progress
 | 功能 | 範圍 |
@@ -19,6 +19,7 @@
 ## 規劃中 / Planned
 | 項目 | 依據 |
 | --- | --- |
+| 贊助與維運成本透明化 | 由獨立 Donation V1 規劃；完成收款對帳與成本憑證核實後才公開彙總，尚未上線財務報告，不承諾發布日期。[既有贊助政策](https://ulgg.online/pages/about.php#page-donators) |
 | 年度人氣大賞結果公開 | 投票公告列明截止為 2027-01-01 00:00、預定結果公布為 2027-01-05（台灣時間）；以最新公告為準 |
 | 隊伍分析指標與視覺化持續改善 | 隊伍分析正式上線公告已說明持續擴充方向；具體版本及時間未定 |
 

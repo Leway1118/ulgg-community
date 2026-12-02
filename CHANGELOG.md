@@ -3,6 +3,7 @@
 本頁是 UL.GG 正式產品更新的人工整理摘要，不是第二套公告系統。公告原文、活動期限及後續更正以 [網站公告 News Timeline](https://ulgg.online/pages/news.php) 為準。未包含官方遊戲維護轉載或尚未發布的內容。
 
 ## 2026-12-02
+- **規則與統計透明化**：社群中心已提供[八大模組的規則與統計方法](docs/RULES_AND_ANALYTICS.md)，區分站內規則、官方資料與估算。
 - **2026 年度回顧正式開放**：Steam 登入後可查看年度戰績、角色與隊伍統計、命運收藏及個人紀念卡。符合資格者完成年度人氣大賞五項問卷，可獲得 7 FS 及永久紀念徽章（每帳號一次）。[年度回顧](https://ulgg.online/pages/checkpoint/2026.php)
 - **Open Community V1**：獨立公開社群庫與三語網站社群中心正式上線，提供問題回報、功能提案、開發進度及電子郵件替代管道。[社群中心](https://ulgg.online/pages/about.php?view=community) · [社群庫](https://github.com/Leway1118/ulgg-community)
 
